@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Know Your Right — Nigerian law, in plain language">
+  <rect width="1200" height="630" fill="#FBFBF9"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="88%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#E7F0EA"/>
+      <stop offset="60%" stop-color="#FBFBF9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Logo badge -->
+  <g transform="translate(96,92)">
+    <rect width="96" height="96" rx="26" fill="#0F5132"/>
+    <g transform="translate(48,48) scale(0.15) translate(-256,-256)" fill="none" stroke="#FBFBF9" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="256" cy="150" r="15" fill="#FBFBF9" stroke="none"/>
+      <line x1="256" y1="164" x2="256" y2="388"/>
+      <line x1="208" y1="388" x2="304" y2="388"/>
+      <line x1="146" y1="176" x2="366" y2="176"/>
+      <line x1="146" y1="176" x2="116" y2="222"/>
+      <line x1="146" y1="176" x2="176" y2="222"/>
+      <path d="M108 222 Q146 260 184 222"/>
+      <line x1="366" y1="176" x2="336" y2="222"/>
+      <line x1="366" y1="176" x2="396" y2="222"/>
+      <path d="M328 222 Q366 260 404 222"/>
+    </g>
+    <text x="120" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#141414">Know Your Right</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="96" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#141414">Know what the law</text>
+  <text x="96" y="386" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#141414"><tspan fill="#0F5132" font-style="italic">actually</tspan> says.</text>
+
+  <!-- Subhead -->
+  <text x="98" y="454" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#5B5F5A">The Constitution, traffic fines, and federal vs state powers —</text>
+  <text x="98" y="496" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#5B5F5A">in plain language. With a real lawyer when you need one.</text>
+
+  <!-- Chips -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#0F5132">
+    <rect x="96" y="536" width="266" height="52" rx="26" fill="#E7F0EA"/>
+    <text x="126" y="570">1999 Constitution</text>
+    <rect x="378" y="536" width="212" height="52" rx="26" fill="#E7F0EA"/>
+    <text x="408" y="570">Traffic fines</text>
+    <rect x="606" y="536" width="250" height="52" rx="26" fill="#E7F0EA"/>
+    <text x="636" y="570">Works offline</text>
+  </g>
+</svg>
